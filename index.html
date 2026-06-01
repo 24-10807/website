@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jaehoo in 2036 | 건축가 & 투자자 김재후의 미래</title>
+    <meta name="description" content="10년 후, 29세의 성공한 건축가이자 투자자 김재후의 삶을 담은 프리미엄 포트폴리오 및 인터랙티브 하우스 플래너 웹사이트입니다.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;800&family=Outfit:wght@300;400;600;800&family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Premium Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Glow Effects -->
+    <div class="bg-glow bg-glow-primary"></div>
+    <div class="bg-glow bg-glow-secondary"></div>
+    <div class="bg-glow bg-glow-tertiary"></div>
+
+    <!-- Header Navigation -->
+    <header id="main-header" class="glass-nav">
+        <div class="header-container">
+            <a href="#" class="logo">
+                <span class="logo-accent">JAEHOO</span><span class="logo-year">.2036</span>
+            </a>
+            <nav class="nav-links">
+                <a href="#hero" class="nav-link active" data-target="hero"><i class="fa-solid fa-user-astronaut"></i> 프로필</a>
+                <a href="#story" class="nav-link" data-target="story"><i class="fa-solid fa-compass"></i> 2036 스토리</a>
+                <a href="#planner" class="nav-link" data-target="planner"><i class="fa-solid fa-drafting-compass"></i> 드림하우스 설계</a>
+                <a href="#guestbook" class="nav-link" data-target="guestbook"><i class="fa-solid fa-comments"></i> 미래 방명록</a>
+            </nav>
+            <div class="time-widget">
+                <i class="fa-solid fa-clock-rotate-left"></i> <span id="current-future-time">2036.06.01</span>
+            </div>
+            <button class="mobile-menu-toggle" id="menu-toggle">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main class="main-content">
+        
+        <!-- SECTION 1: HERO / PROFILE -->
+        <section id="hero" class="section-container hero-section">
+            <div class="grid-container hero-grid">
+                <!-- Profile Card -->
+                <div class="glass-card profile-card" id="profile-dashboard">
+                    <div class="profile-avatar-container">
+                        <div class="avatar-glow"></div>
+                        <div class="profile-avatar">
+                            <!-- Beautiful Geometric Abstract Architecture Graphic/Avatar -->
+                            <div class="avatar-fallback">
+                                <i class="fa-solid fa-user-tie"></i>
+                            </div>
+                        </div>
+                        <span class="active-badge"><span class="ping-dot"></span>Active 2036</span>
+                    </div>
+                    
+                    <div class="profile-info">
+                        <h1 class="profile-name">김재후 <span class="profile-roman">Jaehoo Kim</span></h1>
+                        <p class="profile-title">친환경 건축가 & 자산 투자 전문가</p>
+                        
+                        <div class="profile-meta">
+                            <div class="meta-item">
+                                <i class="fa-solid fa-cake-candles icon-accent"></i>
+                                <span>생일: 2008. 01. 01 (2036년 기준 29세)</span>
+                            </div>
+                            <div class="meta-item">
+                                <i class="fa-solid fa-compass-drafting icon-accent"></i>
+                                <span>광운대 건축공학과 졸업 (공학사)</span>
+                            </div>
+                            <div class="meta-item">
+                                <i class="fa-solid fa-heart-pulse icon-accent"></i>
+                                <span>성격: #친근함 #활동적 #외향적</span>
+                            </div>
+                        </div>
+
+                        <div class="profile-tags">
+                            <span class="tag-badge accent-blue"><i class="fa-solid fa-dumbbell"></i> 헬스</span>
+                            <span class="tag-badge accent-orange"><i class="fa-solid fa-basketball"></i> 농구</span>
+                            <span class="tag-badge accent-pink"><i class="fa-solid fa-microphone"></i> 보컬</span>
+                            <span class="tag-badge accent-green"><i class="fa-solid fa-cat"></i> 고양이 집사</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Daily Status Dashboard -->
+                <div class="glass-card schedule-card">
+                    <div class="card-header">
+                        <h2 class="card-title"><i class="fa-solid fa-calendar-day icon-emerald"></i> 재후의 2036년 오늘의 일정</h2>
+                        <span class="header-tag">Live Feed</span>
+                    </div>
+                    
+                    <div class="timeline-container">
+                        <div class="timeline-item">
+                            <div class="timeline-time">09:00 AM</div>
+                            <div class="timeline-content">
+                                <h4>🏢 친환경 빌딩 설계 회의</h4>
+                                <p>광운대 동문들과 공동 설계하는 스마트 그린 오피스 3D 모델 피드백.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-time">02:00 PM</div>
+                            <div class="timeline-content">
+                                <h4>📈 글로벌 투자 포트폴리오 점검</h4>
+                                <p>미국 친환경 기술주 및 아시아 랜드마크 리츠(REITs) 리밸런싱.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-time">05:30 PM</div>
+                            <div class="timeline-content">
+                                <h4>🏀 피트니스 & 농구 클럽 세션</h4>
+                                <p>러닝 10km 돌파 후 강남 아마추어 리그 동호회 농구 경기 참여.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-time">08:30 PM</div>
+                            <div class="timeline-content">
+                                <h4>🎸 홈 스튜디오 보컬 리허설</h4>
+                                <p>자작곡 데모 보컬 레코딩 및 따뜻한 어쿠스틱 노래 연습.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-time">10:00 PM</div>
+                            <div class="timeline-content">
+                                <h4>🐈 반려묘 '레오'와의 힐링</h4>
+                                <p>골골송을 부르는 레오에게 츄르를 주고 하루를 편안하게 정리.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 2: 2036 STORY -->
+        <section id="story" class="section-container story-section hidden">
+            <h2 class="section-title">2036년, 꿈꾸던 미래가 현실이 되다</h2>
+            <p class="section-subtitle">10년 전 꿈꿨던 광운대 진학, 투자 성공, 반려묘 입양의 결실들</p>
+
+            <div class="grid-container story-grid">
+                <!-- Card 1: Architectural Engineering -->
+                <div class="glass-card career-card animate-card">
+                    <div class="card-bg-icon"><i class="fa-solid fa-city"></i></div>
+                    <h3 class="card-heading"><i class="fa-solid fa-graduation-cap icon-amber"></i> 광운대 건축공학도에서 소장이 되기까지</h3>
+                    <p class="card-text">
+                        "나만의 집을 설계하고 짓는 꿈의 출발점이었던 <strong>광운대학교 건축공학과</strong>. 
+                        대학 시절 밤을 지새우며 익혔던 구조 설계와 친환경 시공 기술은 현재 스마트 시티 시대를 이끄는 
+                        재후 건축사무소의 든든한 밑거름이 되었습니다. 
+                        구조적 안전성과 공간의 미학을 모두 아우르는 따뜻한 집을 짓습니다."
+                    </p>
+                    <div class="badge-row">
+                        <span class="text-badge"><i class="fa-solid fa-award"></i> 광운대 건축공학과 우수 동문</span>
+                        <span class="text-badge"><i class="fa-solid fa-file-signature"></i> 대한민국 건축사(KIRA)</span>
+                    </div>
+                </div>
+
+                <!-- Card 2: Investment Portfolio Dashboard -->
+                <div class="glass-card investment-card animate-card">
+                    <h3 class="card-heading"><i class="fa-solid fa-chart-line icon-emerald"></i> 파이낸셜 프리덤: 투자 성공 포트폴리오</h3>
+                    <div class="investment-stats">
+                        <div class="stat-box">
+                            <span class="stat-label">누적 수익률</span>
+                            <span class="stat-value text-emerald">+428.5%</span>
+                        </div>
+                        <div class="stat-box">
+                            <span class="stat-label">주요 투자처</span>
+                            <span class="stat-value font-small">그린에너지 & 글로벌 부동산</span>
+                        </div>
+                    </div>
+                    
+                    <!-- SVG Interactive Mini-Chart -->
+                    <div class="chart-container" id="chart-wrapper">
+                        <svg id="investment-chart" viewBox="0 0 400 150">
+                            <!-- Grid lines -->
+                            <line x1="10" y1="20" x2="390" y2="20" stroke="rgba(255,255,255,0.05)" />
+                            <line x1="10" y1="60" x2="390" y2="60" stroke="rgba(255,255,255,0.05)" />
+                            <line x1="10" y1="100" x2="390" y2="100" stroke="rgba(255,255,255,0.05)" />
+                            <line x1="10" y1="140" x2="390" y2="140" stroke="rgba(255,255,255,0.05)" />
+                            <!-- Chart path -->
+                            <path id="chart-path" d="M 10 130 Q 80 110 150 90 T 290 50 T 390 15" fill="none" stroke="url(#chart-grad)" stroke-width="4" stroke-linecap="round"/>
+                            <!-- Chart Gradient Definition -->
+                            <defs>
+                                <linearGradient id="chart-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+                                    <stop offset="0%" stop-color="#10b981" />
+                                    <stop offset="50%" stop-color="#3b82f6" />
+                                    <stop offset="100%" stop-color="#60a5fa" />
+                                </linearGradient>
+                            </defs>
+                            <!-- Interactive Pulsing Dot -->
+                            <circle id="chart-dot" cx="390" cy="15" r="6" fill="#60a5fa" />
+                            <circle id="chart-dot-pulse" cx="390" cy="15" r="12" fill="none" stroke="#60a5fa" stroke-width="2" opacity="0.8" />
+                        </svg>
+                    </div>
+                    
+                    <p class="card-caption"><i class="fa-solid fa-circle-info"></i> 매해 성실하고 과감한 리스크 테이킹과 장기적인 친환경 도시 개발 투자로 경제적 독립을 달성했습니다.</p>
+                </div>
+
+                <!-- Card 3: Interactive Cat Room -->
+                <div class="glass-card cat-card animate-card">
+                    <h3 class="card-heading"><i class="fa-solid fa-cat icon-pink"></i> 집사의 꿈: 든든한 동반묘 '레오'</h3>
+                    
+                    <div class="cat-display-wrapper">
+                        <div class="cat-illustration-box">
+                            <!-- CSS Drawn Cat Face or Animated Cat Asset -->
+                            <div class="cat-body">
+                                <div class="cat-ears"></div>
+                                <div class="cat-face">
+                                    <div class="cat-eyes">
+                                        <span class="eye left-eye"></span>
+                                        <span class="eye right-eye"></span>
+                                    </div>
+                                    <div class="cat-nose"></div>
+                                    <div class="cat-whiskers">
+                                        <div class="whisker left-w"></div>
+                                        <div class="whisker right-w"></div>
+                                    </div>
+                                </div>
+                                <div class="cat-blush"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="cat-status-panel">
+                            <p class="cat-bio">"고양이를 키우고 싶다던 19세의 간절한 소망이 드디어 이루어졌습니다. 영리하고 애교 많은 러시안 블루 믹스 '레오'는 재후의 든든한 비타민입니다."</p>
+                            
+                            <div class="cat-meters">
+                                <div class="meter-row">
+                                    <span class="meter-label">친밀도 (Bonding)</span>
+                                    <div class="meter-bar">
+                                        <div class="meter-fill" id="cat-bonding-fill" style="width: 85%"></div>
+                                    </div>
+                                    <span class="meter-text" id="cat-bonding-val">85%</span>
+                                </div>
+                                <div class="meter-row">
+                                    <span class="meter-label">배부름 (Hunger)</span>
+                                    <div class="meter-bar">
+                                        <div class="meter-fill" id="cat-fullness-fill" style="width: 70%"></div>
+                                    </div>
+                                    <span class="meter-text" id="cat-fullness-val">70%</span>
+                                </div>
+                            </div>
+
+                            <div class="cat-actions">
+                                <button class="btn btn-sm btn-pink" id="btn-feed-cat"><i class="fa-solid fa-cookie-bite"></i> 츄르 주기</button>
+                                <button class="btn btn-sm btn-blue" id="btn-pet-cat"><i class="fa-solid fa-hand-holding-heart"></i> 쓰다듬기</button>
+                            </div>
+                            <p class="cat-toast" id="cat-action-toast">레오가 기분 좋게 갸릉거리고 있습니다.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4: Upgraded Interactive Sports, Fitness & Vocal Hub -->
+                <div class="glass-card music-card animate-card" style="grid-column: span 2;">
+                    <!-- Hobbies tab controls -->
+                    <div class="hobbies-tab-header">
+                        <button class="hobby-tab-btn active" data-tab="fitness-tab">
+                            <i class="fa-solid fa-dumbbell text-emerald"></i> 2036 스마트 헬스 & 식단 플래너
+                        </button>
+                        <button class="hobby-tab-btn" data-tab="music-tab">
+                            <i class="fa-solid fa-microphone text-pink"></i> 보컬 라이브 & 코인 노래방 애창곡
+                        </button>
+                    </div>
+
+                    <!-- TAB 1: Smart Fitness & Diet Planner -->
+                    <div class="hobby-tab-content" id="fitness-tab">
+                        <div class="fitness-goal-selector-bar">
+                            <label for="fitness-goal-select"><i class="fa-solid fa-bullseye icon-emerald"></i> 건강 및 체형 목표 선택:</label>
+                            <select id="fitness-goal-select" class="select-glow">
+                                <option value="hypertrophy" selected>💪 근비대 (Hypertrophy Split) - 근 부피와 탄력적인 머슬 증량</option>
+                                <option value="strength">🏋️ 근력 증진 (Strength Split) - 3대 운동 중량 한계 돌파</option>
+                                <option value="definition">🏃 데피니션 (Fat Loss & Definition) - 복근 체지방 컷팅</option>
+                            </select>
+                        </div>
+
+                        <div class="fitness-planner-layout">
+                            <!-- Workout routine split -->
+                            <div class="workout-plan-box">
+                                <h4 class="planner-box-title"><i class="fa-solid fa-calendar-day text-emerald"></i> 재후의 금주 운동 루틴</h4>
+                                <ul class="routine-exercise-list" id="routine-exercise-list">
+                                    <!-- JS will inject workout items here -->
+                                </ul>
+                            </div>
+                            <!-- Diet meal plan and Macros -->
+                            <div class="diet-plan-box">
+                                <h4 class="planner-box-title"><i class="fa-solid fa-plate-wheat text-orange"></i> 하이-프로틴 친환경 식단</h4>
+                                
+                                <!-- Macro Chart Dashboard -->
+                                <div class="diet-macros-dashboard">
+                                    <div class="macro-details">
+                                        <div class="macro-stat">
+                                            <span class="macro-label">탄수화물 (Carbs)</span>
+                                            <div class="macro-progress-bar"><div class="macro-fill bg-blue" id="macro-carb-fill" style="width: 50%"></div></div>
+                                            <span class="macro-value" id="macro-carb-val">280g</span>
+                                        </div>
+                                        <div class="macro-stat">
+                                            <span class="macro-label">단백질 (Protein)</span>
+                                            <div class="macro-progress-bar"><div class="macro-fill bg-emerald" id="macro-prot-fill" style="width: 80%"></div></div>
+                                            <span class="macro-value" id="macro-prot-val">160g</span>
+                                        </div>
+                                        <div class="macro-stat">
+                                            <span class="macro-label">지방 (Fats)</span>
+                                            <div class="macro-progress-bar"><div class="macro-fill bg-amber" id="macro-fat-fill" style="width: 60%"></div></div>
+                                            <span class="macro-value" id="macro-fat-val">65g</span>
+                                        </div>
+                                    </div>
+                                    <div class="calories-ring-container">
+                                        <div class="calories-ring">
+                                            <span id="calories-val">2800 kcal</span>
+                                            <span class="ring-desc">일일 목표 칼로리</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <ul class="diet-meals-list" id="diet-meals-list">
+                                    <!-- JS will inject meal items here -->
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- TAB 2: Vocal Live & Karaoke Playlist -->
+                    <div class="hobby-tab-content hidden" id="music-tab">
+                        <div class="hobbies-grid">
+                            <!-- Left: Original LP Player -->
+                            <div class="hobby-column music-column">
+                                <h4 class="planner-box-title"><i class="fa-solid fa-volume-high text-pink"></i> 홈 스튜디오 라이브 커버 플레이어</h4>
+                                <div class="audio-player-mock">
+                                    <div class="vinyl-record-container">
+                                        <div class="vinyl-record" id="music-vinyl">
+                                            <div class="vinyl-center"></div>
+                                        </div>
+                                        <i class="fa-solid fa-music music-note-float" id="note-1"></i>
+                                        <i class="fa-solid fa-music music-note-float" id="note-2"></i>
+                                    </div>
+                                    <div class="audio-controls">
+                                        <p class="track-title" id="music-track-title">재후의 커버 - "빗속에서" (Acoustic Cover)</p>
+                                        <div class="playback-bar">
+                                            <div class="playback-fill" id="music-progress"></div>
+                                        </div>
+                                        <div class="playback-buttons">
+                                            <button class="btn-audio" id="btn-play-music"><i class="fa-solid fa-play" id="play-icon"></i></button>
+                                            <span class="audio-status" id="music-status-text">Click Play for Ambient Beat</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="basketball-extra-stats" style="margin-top: 15px;">
+                                    <h4 class="planner-box-title" style="margin-bottom: 8px;"><i class="fa-solid fa-basketball text-orange"></i> 농구 클럽 피지컬 스탯 (2036)</h4>
+                                    <div class="basketball-badges">
+                                        <span class="badge-mini" style="background:rgba(245,158,11,0.1); border-color:rgba(245,158,11,0.3); color:#fcd34d;">3대 운동 중량: 450kg</span>
+                                        <span class="badge-mini" style="background:rgba(96,165,250,0.1); border-color:rgba(96,165,250,0.3); color:#93c5fd;">서전트 점프: 70cm</span>
+                                        <span class="badge-mini" style="background:rgba(236,72,153,0.1); border-color:rgba(236,72,153,0.3); color:#fbcfe8;">슈팅 성공률: 3점슛 42%</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Right: Karaoke Playlist with custom chimes -->
+                            <div class="hobby-column noraebang-playlist-column">
+                                <div class="neon-noraebang-header">
+                                    <span class="noraebang-logo"><i class="fa-solid fa-bolt"></i> TJ.재후 코인 노래방</span>
+                                    <span class="neon-coin-tag"><i class="fa-solid fa-coins"></i> 10 COINS</span>
+                                </div>
+                                
+                                <ul class="karaoke-songs-list">
+                                    <li class="karaoke-song-item" data-song="emergency">
+                                        <div class="song-num">20361</div>
+                                        <div class="song-details">
+                                            <span class="song-title">응급실</span>
+                                            <span class="song-singer">izi (재후의 18번 애창곡)</span>
+                                        </div>
+                                        <button class="btn-karaoke-play" title="멜로디 훅 듣기"><i class="fa-solid fa-play"></i></button>
+                                    </li>
+                                    <li class="karaoke-song-item" data-song="soju">
+                                        <div class="song-num">20362</div>
+                                        <div class="song-details">
+                                            <span class="song-title">소주 한 잔</span>
+                                            <span class="song-singer">임창정 (내추럴 락 발라드)</span>
+                                        </div>
+                                        <button class="btn-karaoke-play" title="멜로디 훅 듣기"><i class="fa-solid fa-play"></i></button>
+                                    </li>
+                                    <li class="karaoke-song-item" data-song="endsong">
+                                        <div class="song-num">20363</div>
+                                        <div class="song-details">
+                                            <span class="song-title">끝사랑</span>
+                                            <span class="song-singer">김범수 (감성 보컬 가창곡)</span>
+                                        </div>
+                                        <button class="btn-karaoke-play" title="멜로디 훅 듣기"><i class="fa-solid fa-play"></i></button>
+                                    </li>
+                                    <li class="karaoke-song-item" data-song="glad">
+                                        <div class="song-num">20364</div>
+                                        <div class="song-details">
+                                            <span class="song-title">사랑하길 잘했어</span>
+                                            <span class="song-singer">신용재 (초고음 하이라이트)</span>
+                                        </div>
+                                        <button class="btn-karaoke-play" title="멜로디 훅 듣기"><i class="fa-solid fa-play"></i></button>
+                                    </li>
+                                </ul>
+                                <div class="karaoke-chime-toast" id="karaoke-melody-status">
+                                    <i class="fa-solid fa-circle-question"></i> 곡 번호의 재생 버튼을 누르면 15초 하이라이트 멜로디가 출력됩니다.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 3: DREAM HOUSE PLANNER -->
+        <section id="planner" class="section-container planner-section hidden">
+            <h2 class="section-title">나만의 집 설계하기 (Dream House Planner)</h2>
+            <p class="section-subtitle">광운대 건축공학과 출신 김재후 소장이 개발한 드래그 앤 드롭 2D 평면 설계 프레임워크</p>
+
+            <div class="planner-layout-grid">
+                <!-- Control Tool Panel -->
+                <div class="glass-card planner-controls-card">
+                    <h3>🛠️ 설계 도구 모음</h3>
+                    
+                    <div class="tool-section">
+                        <h4>1. 방 템플릿 드래그</h4>
+                        <p class="tool-desc">원하는 용도의 방 타일을 그리드 위로 클릭해서 배치하세요.</p>
+                        <div class="room-selector-list">
+                            <div class="room-selector-item room-bedroom" data-room="bedroom" draggable="true">
+                                <i class="fa-solid fa-bed"></i> 침실 (Bedroom)
+                            </div>
+                            <div class="room-selector-item room-living" data-room="living" draggable="true">
+                                <i class="fa-solid fa-couch"></i> 거실 (Living Room)
+                            </div>
+                            <div class="room-selector-item room-music" data-room="music" draggable="true">
+                                <i class="fa-solid fa-microphone-lines"></i> 음악 스튜디오
+                            </div>
+                            <div class="room-selector-item room-cat" data-room="cat" draggable="true">
+                                <i class="fa-solid fa-cat"></i> 레오 캣룸 (Cat Playroom)
+                            </div>
+                            <div class="room-selector-item room-gym" data-room="gym" draggable="true">
+                                <i class="fa-solid fa-dumbbell"></i> 홈 트레이닝 짐
+                            </div>
+                            <div class="room-selector-item room-terrace" data-room="terrace" draggable="true">
+                                <i class="fa-solid fa-tree"></i> 테라스 & 정원
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tool-section">
+                        <h4>2. 소품/가구 스탬프</h4>
+                        <p class="tool-desc">방 타일이 활성화된 상태에서 가구 아이콘을 얹을 수 있습니다.</p>
+                        <div class="furniture-selector-grid">
+                            <button class="furn-stamp-btn" data-furn="bed"><i class="fa-solid fa-bed"></i><br>침대</button>
+                            <button class="furn-stamp-btn" data-furn="sofa"><i class="fa-solid fa-couch"></i><br>소파</button>
+                            <button class="furn-stamp-btn" data-furn="basketball"><i class="fa-solid fa-basketball"></i><br>농구골대</button>
+                            <button class="furn-stamp-btn" data-furn="cattower"><i class="fa-solid fa-tree-city"></i><br>캣타워</button>
+                            <button class="furn-stamp-btn" data-furn="piano"><i class="fa-solid fa-music"></i><br>피아노</button>
+                            <button class="furn-stamp-btn" data-furn="plant"><i class="fa-solid fa-seedling"></i><br>반려식물</button>
+                        </div>
+                    </div>
+
+                    <!-- Enhanced layout freedom tools -->
+                    <div class="tool-section">
+                        <h4>3. 자유 설계 & 벽체 브러쉬</h4>
+                        <p class="tool-desc">그리드 셀을 클릭하거나 문지르면 푸른빛의 벽면이 직접 드로잉됩니다.</p>
+                        <button class="btn btn-sm btn-full" id="btn-toggle-wall-brush" style="background: rgba(0, 240, 255, 0.15); border: 1px solid rgba(0, 240, 255, 0.4); color: #00f0ff; margin-bottom: 12px;">
+                            <i class="fa-solid fa-paint-brush"></i> 벽면 그리기 브러쉬: OFF
+                        </button>
+                        
+                        <p class="tool-desc" style="margin-top: 5px;">원하는 가로/세로 격자 크기의 맞춤형 방을 생성하여 배치합니다.</p>
+                        <div class="custom-room-creator" style="display: flex; flex-direction: column; gap: 6px; margin-top: 6px;">
+                            <input type="text" id="custom-room-name" placeholder="방 명칭 (예: 비밀 작업실)" style="background:rgba(255,255,255,0.03); border:1px solid var(--border-glass); border-radius:4px; padding: 6px 10px; font-size: 0.8rem; color:#fff;">
+                            <div style="display: flex; gap: 6px;">
+                                <select id="custom-room-color" style="flex: 1; background:rgba(0,0,0,0.3); border:1px solid var(--border-glass); border-radius:4px; color:#fff; padding: 6px; font-size: 0.8rem;">
+                                    <option value="bedroom">🛏️ 침실 파란색</option>
+                                    <option value="living">🛋️ 거실 초록색</option>
+                                    <option value="music">🎤 음악 분홍색</option>
+                                    <option value="cat">🐈 캣룸 보라색</option>
+                                    <option value="gym">🏋️ 헬스 주황색</option>
+                                    <option value="terrace">🌿 정원 청록색</option>
+                                </select>
+                                <input type="number" id="custom-room-w" placeholder="가로" min="2" max="10" value="4" style="width: 50px; background:rgba(255,255,255,0.03); border:1px solid var(--border-glass); border-radius:4px; color:#fff; padding: 6px; font-size: 0.8rem; text-align: center;">
+                                <input type="number" id="custom-room-h" placeholder="세로" min="2" max="10" value="3" style="width: 50px; background:rgba(255,255,255,0.03); border:1px solid var(--border-glass); border-radius:4px; color:#fff; padding: 6px; font-size: 0.8rem; text-align: center;">
+                            </div>
+                            <button class="btn btn-sm btn-emerald" id="btn-create-custom-room" style="width:100%"><i class="fa-solid fa-plus"></i> 나만의 맞춤 방 생성</button>
+                        </div>
+                    </div>
+
+                    <div class="tool-section action-buttons">
+                        <button class="btn btn-emerald btn-full" id="btn-save-plan"><i class="fa-solid fa-floppy-disk"></i> 도면 저장 (Local)</button>
+                        <button class="btn btn-blue btn-full" id="btn-export-plan"><i class="fa-solid fa-file-image"></i> 도면 이미지 다운로드 (PNG)</button>
+                        <button class="btn btn-red btn-full" id="btn-clear-plan"><i class="fa-solid fa-trash-can"></i> 전체 초기화</button>
+                    </div>
+                </div>
+
+                <!-- Main Designing Canvas / Grid Area -->
+                <div class="planner-canvas-area">
+                    <div class="canvas-header-bar">
+                        <div class="canvas-title-box">
+                            <span class="blueprint-tag">BLUEPRINT 2036</span>
+                            <h4 id="canvas-status">현재 활성 상태: 설계 시작 대기 중</h4>
+                        </div>
+                        <div class="canvas-scale-controls">
+                            <button class="scale-btn" id="btn-zoom-in"><i class="fa-solid fa-magnifying-glass-plus"></i></button>
+                            <button class="scale-btn" id="btn-zoom-out"><i class="fa-solid fa-magnifying-glass-minus"></i></button>
+                        </div>
+                    </div>
+                    
+                    <!-- The Grid Workspace -->
+                    <div class="design-workspace" id="design-workspace">
+                        <div class="grid-layer" id="grid-layer">
+                            <!-- JS will generate cells here for visually snapping -->
+                        </div>
+                        <div class="rooms-container-layer" id="rooms-layer">
+                            <!-- Placed room blocks will float here -->
+                        </div>
+                    </div>
+
+                    <!-- AI Architecture Analysis Output -->
+                    <div class="glass-card ai-feedback-card">
+                        <div class="ai-header">
+                            <div class="ai-avatar"><i class="fa-solid fa-robot"></i></div>
+                            <div class="ai-title">
+                                <strong>미래의 재후 AI 건축 어드바이저</strong>
+                                <span class="ai-status"><span class="pulse-dot"></span>구조 분석 대기 중</span>
+                            </div>
+                        </div>
+                        <p class="ai-feedback-text" id="ai-feedback-box">
+                            방을 드래그하여 그리드에 올려놓거나, 벽체 브러쉬를 켜고 격자 위를 드로잉해 보세요. 동선 흐름, 캣룸의 최적 채광 상태, 음악실 방음 배치 조화 등을 종합 분석하여 전문적인 가이드라인을 제공합니다!
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 4: GUESTBOOK -->
+        <section id="guestbook" class="section-container guestbook-section hidden">
+            <h2 class="section-title">2036년의 김재후에게 전하는 축하 메시지</h2>
+            <p class="section-subtitle">꿈을 완벽하게 이룬 재후에게 소중한 조언이나 따뜻한 안부 인사를 남겨주세요.</p>
+
+            <div class="grid-container guestbook-grid">
+                <!-- Guestbook Form -->
+                <div class="glass-card guestbook-form-card">
+                    <h3>✍️ 방명록 작성하기</h3>
+                    <form id="form-guestbook" class="modern-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="guest-name">닉네임</label>
+                                <input type="text" id="guest-name" required placeholder="이름 또는 별명" maxlength="15">
+                            </div>
+                            <div class="form-group">
+                                <label for="guest-relationship">관계</label>
+                                <select id="guest-relationship">
+                                    <option value="friend">고교 동창</option>
+                                    <option value="univ">대학 선후배 (광운대)</option>
+                                    <option value="partner">비즈니스 파트너</option>
+                                    <option value="fan">미래 응원단</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label>메시지 아이콘 스티커</label>
+                            <div class="sticker-selector">
+                                <input type="radio" name="sticker" id="st-celebrate" value="celebrate" checked>
+                                <label for="st-celebrate" class="sticker-label"><i class="fa-solid fa-party-horn"></i> 축하</label>
+
+                                <input type="radio" name="sticker" id="st-cheer" value="cheer">
+                                <label for="st-cheer" class="sticker-label"><i class="fa-solid fa-fire"></i> 응원</label>
+
+                                <input type="radio" name="sticker" id="st-cat" value="cat">
+                                <label for="st-cat" class="sticker-label"><i class="fa-solid fa-cat"></i> 야옹</label>
+
+                                <input type="radio" name="sticker" id="st-house" value="house">
+                                <label for="st-house" class="sticker-label"><i class="fa-solid fa-house"></i> 건축</label>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="guest-msg">응원 메시지</label>
+                            <textarea id="guest-msg" rows="4" required placeholder="2036년의 멋진 재후에게 보내는 격려의 글..." maxlength="200"></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-emerald btn-full"><i class="fa-solid fa-paper-plane"></i> 방명록 남기기</button>
+                    </form>
+                </div>
+
+                <!-- Guestbook List Area -->
+                <div class="guestbook-list-container">
+                    <div class="list-header-bar">
+                        <h3>💬 방명록 피드 <span class="badge-count" id="guestbook-count">0</span></h3>
+                        <div class="filter-buttons">
+                            <button class="filter-btn active" data-filter="all">전체</button>
+                            <button class="filter-btn" data-filter="friend">친구</button>
+                            <button class="filter-btn" data-filter="univ">광운대</button>
+                            <button class="filter-btn" data-filter="partner">파트너</button>
+                        </div>
+                    </div>
+                    
+                    <div class="guestbook-feed" id="guestbook-feed">
+                        <!-- Loaded items will go here -->
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <p class="copyright">© 2026-2036 Kim Jaehoo. All rights reserved. Designed for a bright future.</p>
+            <div class="footer-socials">
+                <a href="#" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" class="social-icon"><i class="fa-brands fa-github"></i></a>
+                <a href="#" class="social-icon"><i class="fa-solid fa-envelope"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="app.js"></script>
+    <script src="planner.js"></script>
+    <script src="guestbook.js"></script>
+</body>
+</html>
